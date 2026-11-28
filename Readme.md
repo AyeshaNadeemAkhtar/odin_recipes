@@ -1,8 +1,5 @@
-Hello!
-     This is a HTML recipes project.
+# Odin_Recipes
 
-Courier New
-Lucida Console
-Consolas
-Monaco
-Andale Mono
+This is task for Odin frontend development roadmap. It list recipes for different dishes such as lasagne.
+
+🔗 [Live Demo](https://ayeshanadeemakhtar.github.io/odin_recipes/)
